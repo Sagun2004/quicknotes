@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/quicknotes/static/css/main.d96e504f.css",
+    "main.js": "/quicknotes/static/js/main.e09c4832.js",
+    "index.html": "/quicknotes/index.html",
+    "main.d96e504f.css.map": "/quicknotes/static/css/main.d96e504f.css.map",
+    "main.e09c4832.js.map": "/quicknotes/static/js/main.e09c4832.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d96e504f.css",
+    "static/js/main.e09c4832.js"
+  ]
+}
